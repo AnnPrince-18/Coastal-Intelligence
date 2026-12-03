@@ -4,7 +4,7 @@ Coastal & Beach Safety Intelligence is a data analytics project developed using 
 
 The project integrates multiple datasets to transform raw data into meaningful insights through interactive dashboards and visual reports. It aims to support better understanding of coastal environments, identify important patterns and provide an informative overview of beach and water conditions
 
-##🎯 Project Objectives
+## 🎯 Project Objectives
 - Analyse coastal and beach-related information across Kerala.
 - Understand weather patterns and environmental conditions.
 - Monitor water quality indicators and their variations.
@@ -12,7 +12,7 @@ The project integrates multiple datasets to transform raw data into meaningful i
 - Analyse tourism-related trends and visitor patterns.
 - Present meaningful insights through interactive visualizations.
 
-##🗂️ Datasets Used
+## 🗂️ Datasets Used
 The project combines four main datasets:
 
 1. Beach Information
@@ -43,14 +43,14 @@ The project combines four main datasets:
 - Safety categories
 - Geographical information
 
-##📊 Dashboard Features
+## 📊 Dashboard Features
 - Coastal Overview: Provides an overall view of coastal locations and key indicators.
 - Tourism & Weather Analysis: Explores tourism patterns alongside weather conditions.
 - Water Quality Intelligence: Analyses water quality indicators, including pH, dissolved oxygen and BOD.
 - Beach Explorer: Displays beach locations and geographical information through interactive visualizations.
 
   
-##🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
@@ -58,7 +58,7 @@ The project combines four main datasets:
 - Data Modelling
 - Data Visualization
 
-##⚙️ Project Workflow
+## ⚙️ Project Workflow
 1. Dataset collection and preparation.
 2. Data cleaning and transformation using Power Query.
 3. Data modelling and relationship creation.
@@ -66,7 +66,7 @@ The project combines four main datasets:
 5. Creation of interactive charts, maps and KPIs.
 6. Dashboard design and visualization
 
-##💡 Key Learning Outcomes
+## 💡 Key Learning Outcomes
 
 - Practical experience in data analytics and business intelligence.
 - Understanding data cleaning and transformation techniques.
@@ -74,6 +74,6 @@ The project combines four main datasets:
 - Developing interactive dashboards using Power BI.
 - Presenting complex information through meaningful visualizations
 
-##📌 Project Outcome
+## 📌 Project Outcome
 
 Developed an interactive Power BI dashboard that brings together coastal, weather, tourism and water quality information to provide a consolidated view of Kerala's coastal environment
